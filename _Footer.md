@@ -7,4 +7,4 @@ pip3 install PyQt5
 
 아래 절차 진행
 
-![text](C:\Users\USER\Desktop\1234.jpg)
+![text](C:/Users/USER/Desktop/1234.jpg)
